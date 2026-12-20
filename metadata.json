@@ -1,0 +1,6 @@
+{
+  "name": "KagazAI",
+  "description": "Vernacular Document & Scheme Navigator for India — turns government circulars, scholarship notices, utility bills, and civic forms into plain Marathi, Hindi, or English action guides.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
